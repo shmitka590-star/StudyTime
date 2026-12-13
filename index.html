@@ -39,6 +39,15 @@ input{font-family:'Nunito',sans-serif;}
 .passage-box{background:#fef3c7;border-radius:16px;padding:16px;margin-bottom:14px;font-size:14px;line-height:1.75;color:#78350f;border-left:4px solid #f59e0b;}
 .q-card{background:#fff;border-radius:20px;padding:20px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,0.08);}
 .q-text{font-size:17px;font-weight:700;color:#1e293b;margin-bottom:16px;line-height:1.5;}
+.question-note{color:#5b21b6;font-size:14px;font-weight:800;margin-bottom:12px;}
+.question-action{min-height:44px;border:2px solid #ddd6fe;border-radius:12px;background:#f5f3ff;color:#5b21b6;padding:8px 14px;font-size:15px;font-weight:800;}
+.question-action:disabled{opacity:0.6;cursor:default;}
+.spelling-audio{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;}
+.spelling-audio details{width:100%;color:#5b21b6;font-size:14px;}
+.spelling-audio summary{cursor:pointer;padding:8px 0;font-weight:800;}
+.spelling-audio select{max-width:100%;min-height:44px;border:1px solid #ddd6fe;border-radius:8px;background:white;color:#1e293b;font-size:16px;padding:6px;margin:4px 0;}
+.question-feedback{color:#5b21b6;font-weight:800;margin-top:10px;}
+.question-feedback:empty{margin-top:0;}
 .result-screen{text-align:center;padding:20px;}
 .result-item{background:#f5f3ff;border-radius:12px;padding:12px;margin-bottom:8px;text-align:left;border-left:4px solid #ef4444;}
 .result-item.correct{border-left-color:#10b981;background:#f0fdf4;}
@@ -113,10 +122,10 @@ Amelia:{
   english:{
     title:'English', emoji:'📚', color:'linear-gradient(135deg,#ec4899,#a855f7)',
     tasks:[
-      {id:1,title:'🌟 Spell Like a Star!',difficulty:'easy',locked:false,questions:[{t:'m',q:'Which word is spelled correctly?',o:['recieve','believe','freind','beleive'],a:'believe'},{t:'m',q:'Which word is spelled correctly?',o:['neccesary','necesary','necessary','necessery'],a:'necessary'},{t:'m',q:'Which word is spelled correctly?',o:['enviroment','environment','enviornment','environmant'],a:'environment'},{t:'m',q:'Which word is spelled correctly?',o:['recomend','reccomend','recommend','recommand'],a:'recommend'},{t:'m',q:'Which word is spelled correctly?',o:['seperate','sepperate','separrate','separate'],a:'separate'}]},
+      {id:1,title:'🌟 Spell Like a Star!',difficulty:'easy',locked:false,questions:[{t:'m',q:'Which word is spelled correctly?',o:['recieve','believe','freind','beleive'],a:'believe',spellingSentence:'I believe you can do it.'},{t:'m',q:'Which word is spelled correctly?',o:['neccesary','necesary','necessary','necessery'],a:'necessary',spellingSentence:'A helmet is necessary when you ride a bike.'},{t:'m',q:'Which word is spelled correctly?',o:['enviroment','environment','enviornment','environmant'],a:'environment',spellingSentence:'Planting trees helps the environment.'},{t:'m',q:'Which word is spelled correctly?',o:['recomend','reccomend','recommend','recommand'],a:'recommend',spellingSentence:'I recommend this book to my friends.'},{t:'m',q:'Which word is spelled correctly?',o:['seperate','sepperate','separrate','separate'],a:'separate',spellingSentence:'Keep the red pencils in a separate box.'}]},
       {id:2,title:'📝 Word Detective',difficulty:'easy',locked:true,questions:[{t:'m',q:'What word type is "quickly"?',o:['noun','verb','adjective','adverb'],a:'adverb'},{t:'m',q:'What word type is "enormous"?',o:['noun','verb','adjective','adverb'],a:'adjective'},{t:'m',q:'What word type is "happiness"?',o:['noun','verb','adjective','adverb'],a:'noun'},{t:'m',q:'What word type is "sprinted"?',o:['noun','verb','adjective','adverb'],a:'verb'},{t:'m',q:'What word type is "beneath"?',o:['adjective','adverb','preposition','conjunction'],a:'preposition'}]},
       {id:3,title:'🔄 Change It Up!',difficulty:'easy',locked:true,questions:[{t:'m',q:'What is the plural of "child"?',o:['childs','children','childrens','childer'],a:'children'},{t:'m',q:'What is the plural of "mouse"?',o:['mouses','mousies','mices','mice'],a:'mice'},{t:'m',q:'What is the plural of "tooth"?',o:['tooths','teeths','teeth','toothes'],a:'teeth'},{t:'m',q:'What is the plural of "foot"?',o:['foots','feets','feet','footes'],a:'feet'},{t:'m',q:'What is the past tense of "run"?',o:['runned','runs','ran','ranned'],a:'ran'}]},
-      {id:4,title:'🎯 More Spelling Fun!',difficulty:'easy',locked:true,questions:[{t:'m',q:'Which word is spelled correctly?',o:['definately','definitly','definitely','definatly'],a:'definitely'},{t:'m',q:'Which word is spelled correctly?',o:['immediatly','immediately','imediately','immedietly'],a:'immediately'},{t:'m',q:'Which word is spelled correctly?',o:['parliment','parliament','parliamant','parliamont'],a:'parliament'},{t:'m',q:'What is the past tense of "swim"?',o:['swimmed','swam','swum','swims'],a:'swam'},{t:'m',q:'What is the past tense of "write"?',o:['writed','written','wrote','writes'],a:'wrote'}]},
+      {id:4,title:'🎯 More Spelling Fun!',difficulty:'easy',locked:true,questions:[{t:'m',q:'Which word is spelled correctly?',o:['definately','definitly','definitely','definatly'],a:'definitely',spellingSentence:'I will definitely be there.'},{t:'m',q:'Which word is spelled correctly?',o:['immediatly','immediately','imediately','immedietly'],a:'immediately',spellingSentence:'Please come inside immediately.'},{t:'m',q:'Which word is spelled correctly?',o:['parliment','parliament','parliamant','parliamont'],a:'parliament',spellingSentence:'Members of Parliament meet in London.'},{t:'m',q:'What is the past tense of "swim"?',o:['swimmed','swam','swum','swims'],a:'swam'},{t:'m',q:'What is the past tense of "write"?',o:['writed','written','wrote','writes'],a:'wrote'}]},
       {id:5,title:'🏆 Word Master',difficulty:'easy',locked:true,questions:[{t:'m',q:'What word type is "and"?',o:['preposition','conjunction','pronoun','adverb'],a:'conjunction'},{t:'m',q:'What word type is "she"?',o:['noun','verb','adjective','pronoun'],a:'pronoun'},{t:'m',q:'In "She ran quickly," what is "quickly"?',o:['noun','verb','adjective','adverb'],a:'adverb'},{t:'m',q:'What is the past tense of "think"?',o:['thinked','thunk','thought','thinks'],a:'thought'},{t:'m',q:'Choose the correct word: "I can\'t ___ you – speak louder!"',o:['here','hear','heer','her'],a:'hear'}]},
       {id:6,title:'🎨 Punctuation Party',difficulty:'medium',locked:true,questions:[{t:'m',q:'Choose the correct word: "There are ___ cats on the roof."',o:['to','too','two','tow'],a:'two'},{t:'m',q:'Which sentence uses an apostrophe correctly?',o:['The dogs bone','The dog\'s bone','The Dog\'s Bone is theirs','The dogs\' bone are here'],a:'The dog\'s bone'},{t:'m',q:'Which sentence uses a comma correctly?',o:['I bought apples oranges and bananas.','I bought apples, oranges and bananas.','I bought, apples oranges and bananas.','I bought apples oranges, and bananas'],a:'I bought apples, oranges and bananas.'},{t:'m',q:'Which sentence is punctuated correctly as direct speech?',o:['"come here" said the teacher.','Come here, said the teacher.','"Come here," said the teacher.','Come here," said the teacher.'],a:'"Come here," said the teacher.'}]},
       {id:7,title:'🧩 Grammar Games',difficulty:'medium',locked:true,questions:[{t:'m',q:'Which sentence contains a relative clause?',o:['She ran fast.','The dog barked.','The boy who scored the goal celebrated.','It rained all day.'],a:'The boy who scored the goal celebrated.'},{t:'m',q:'What is the subject of the sentence: "The cat chased the mouse."?',o:['chased','the mouse','The cat','the sentence'],a:'The cat'},{t:'m',q:'What is the object of the sentence: "She kicked the ball."?',o:['She','kicked','the ball','hard'],a:'the ball'},{t:'m',q:'Identify the subordinating conjunction: "Although it was raining, they played outside."',o:['it','raining','they','Although'],a:'Although'},{t:'m',q:'Identify the modal verb: "She might go to the party."',o:['She','might','go','party'],a:'might'}]},
@@ -172,8 +181,8 @@ Adela:{
       {id:3,title:'🌟 First Letters',difficulty:'easy',locked:true,questions:[{t:'m',q:'What letter does "igloo" start with?',o:['a','e','i','u'],a:'i'},{t:'m',q:'What letter comes after "A" in the alphabet?',o:['B','C','D','E'],a:'B'},{t:'m',q:'What letter comes after "F"?',o:['D','E','G','H'],a:'G'},{t:'m',q:'What letter comes after "M"?',o:['K','L','N','O'],a:'N'}]},
       {id:4,title:'📝 Letter Mix',difficulty:'easy',locked:true,questions:[{t:'m',q:'What letter comes before "D"?',o:['A','B','C','E'],a:'C'},{t:'m',q:'What letter comes before "P"?',o:['M','N','O','Q'],a:'O'},{t:'m',q:'Which comes first in the alphabet: "cat" or "bat"?',o:['cat','bat','they are the same'],a:'bat'},{t:'m',q:'Which comes first in the alphabet: "dog" or "fox"?',o:['dog','fox','they are the same'],a:'dog'},{t:'m',q:'Which comes first in the alphabet: "sun" or "moon"?',o:['sun','moon','they are the same'],a:'moon'}]},
       {id:5,title:'🏆 Letter Champion',difficulty:'easy',locked:true,questions:[{t:'m',q:'How many letters are in the word "CAT"?',o:['2','3','4','5'],a:'3'},{t:'m',q:'How many letters are in the word "DOG"?',o:['2','3','4','5'],a:'3'},{t:'m',q:'How many letters are in "FISH"?',o:['3','4','5','6'],a:'4'},{t:'m',q:'Which of these is a real word?',o:['zfk','sat','bxm','qwp'],a:'sat'},{t:'m',q:'Which word is the name of an animal?',o:['jump','cat','run','big'],a:'cat'}]},
-      {id:6,title:'🔡 ABC Order',difficulty:'medium',locked:true,questions:[{t:'m',q:'Which word is a colour?',o:['cat','run','blue','jump'],a:'blue'},{t:'m',q:'Which word is a number?',o:['cat','big','run','three'],a:'three'},{t:'m',q:'Which word means something you eat?',o:['run','apple','big','jump'],a:'apple'},{t:'m',q:'Which is the correct spelling?',o:['smil','smille','smile','smyle'],a:'smile'},{t:'m',q:'Which is the correct spelling?',o:['thuh','the','teh','dhe'],a:'the'}]},
-      {id:7,title:'📏 Word Detective',difficulty:'medium',locked:true,questions:[{t:'m',q:'Which is the correct spelling?',o:['wos','woz','was','waz'],a:'was'},{t:'m',q:'Which is the correct spelling?',o:['sed','seid','sayd','said'],a:'said'},{t:'m',q:'Which is the correct spelling?',o:['com','cum','came','caim'],a:'came'},{t:'m',q:'Which is the correct spelling?',o:['liek','lyke','like','lik'],a:'like'},{t:'m',q:'Which of these is a sentence?',o:['big red','The cat sat.','cat mat','run fast jump'],a:'The cat sat.'}]},
+      {id:6,title:'🔡 ABC Order',difficulty:'medium',locked:true,questions:[{t:'m',q:'Which word is a colour?',o:['cat','run','blue','jump'],a:'blue'},{t:'m',q:'Which word is a number?',o:['cat','big','run','three'],a:'three'},{t:'m',q:'Which word means something you eat?',o:['run','apple','big','jump'],a:'apple'},{t:'m',q:'Which is the correct spelling?',o:['smil','smille','smile','smyle'],a:'smile',spellingSentence:'The puppy made me smile.'},{t:'m',q:'Which is the correct spelling?',o:['thuh','the','teh','dhe'],a:'the',spellingSentence:'The cat sat on the mat.'}]},
+      {id:7,title:'📏 Word Detective',difficulty:'medium',locked:true,questions:[{t:'m',q:'Which is the correct spelling?',o:['wos','woz','was','waz'],a:'was',spellingSentence:'Yesterday was sunny.'},{t:'m',q:'Which is the correct spelling?',o:['sed','seid','sayd','said'],a:'said',spellingSentence:'Mum said hello.'},{t:'m',q:'Which is the correct spelling?',o:['com','cum','came','caim'],a:'came',spellingSentence:'My friend came to play.'},{t:'m',q:'Which is the correct spelling?',o:['liek','lyke','like','lik'],a:'like',spellingSentence:'I like apples.'},{t:'m',q:'Which of these is a sentence?',o:['big red','The cat sat.','cat mat','run fast jump'],a:'The cat sat.'}]},
       {id:8,title:'🎨 Word Categories',difficulty:'medium',locked:true,questions:[{t:'m',q:'What does a sentence always start with?',o:['a full stop','a capital letter','a comma','a small letter'],a:'a capital letter'},{t:'m',q:'What does a sentence usually end with?',o:['a comma','a capital letter','a full stop','a space'],a:'a full stop'},{t:'m',q:'Which sentence makes sense?',o:['Dog the ran.','The dog ran.','Ran dog the.','The ran dog.'],a:'The dog ran.'},{t:'m',q:'Which word can complete: "The ___ is hot."',o:['run','big','sun','jump'],a:'sun'},{t:'m',q:'Which word can complete: "I like to ___ my bike."',o:['eat','ride','sleep','blue'],a:'ride'}]},
       {id:9,title:'✨ Writing Wizard!',difficulty:'hard',locked:true,questions:[{t:'m',q:'Which word can complete: "The bird can ___."',o:['heavy','big','fly','loud'],a:'fly'},{t:'m',q:'Which word can complete: "She has a red ___."',o:['run','tall','ball','jump'],a:'ball'},{t:'m',q:'Which letter is this? "A"',o:['A','B','C','D'],a:'A'},{t:'m',q:'Which letter is this? "M"',o:['N','M','W','H'],a:'M'},{t:'m',q:'Which letter is this? "S"',o:['Z','N','S','G'],a:'S'},{t:'m',q:'Which is the letter "b"?',o:['d','p','q','b'],a:'b'},{t:'m',q:'Which is the letter "d"?',o:['b','p','q','d'],a:'d'}]}
     ]
@@ -181,15 +190,21 @@ Adela:{
 }
 };
 
-let state={child:null,subject:null,taskId:null,qIdx:0,xp:0,currentCtx:null,taskAnswers:[]};
+let state={child:null,subject:null,xp:0};
+let advanceTimer;
+let spokenPrompt;
 
 function show(id){
+  if(id!=='screen-task'){
+    clearTimeout(advanceTimer);
+    stopSpeaking();
+  }
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   document.getElementById(id).classList.add('active');
 }
 
 function goHome(){
-  state={child:null,subject:null,taskId:null,qIdx:0,xp:state.xp,currentCtx:null,taskAnswers:[]};
+  state={child:null,subject:null,xp:state.xp};
   show('screen-home');
   document.getElementById('xp-display').style.display='none';
 }
@@ -205,9 +220,6 @@ function selectChild(c){
 function selectSubject(s){
   state.subject=s;
   state.taskId=null;
-  state.qIdx=0;
-  state.currentCtx=null;
-  state.taskAnswers=[];
   renderSubjectScreen();
 }
 
@@ -217,9 +229,14 @@ function selectTask(taskId){
   if(task.locked){alert('🔒 This task is locked! Complete the previous task first.');return;}
   state.taskId=taskId;
   state.qIdx=0;
-  state.currentCtx=null;
+  let passage=null;
+  state.queue=task.questions.map(question=>{
+    passage=question.ctx||passage;
+    return {question,passage,skipped:false};
+  });
+  state.answerLocked=false;
   state.taskAnswers=[];
-  renderTask();
+  renderTask(false,true);
 }
 
 function renderChildScreen(){
@@ -247,40 +264,129 @@ function renderSubjectScreen(){
   show('screen-subject');
 }
 
-function renderTask(){
+function renderTask(skipped=false,focusQuestion=false){
+  stopSpeaking();
   const sub=CUR[state.child][state.subject];
   const task=sub.tasks.find(t=>t.id===state.taskId);
-  const q=task.questions[state.qIdx];
+  const entry=state.queue[state.qIdx];
+  const q=entry.question;
   const total=task.questions.length;
   const pct=Math.round((state.qIdx/total)*100);
-  if(q.ctx) state.currentCtx=q.ctx;
-  let html=`<div style="padding-top:8px;"><div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;"><button onclick="renderSubjectScreen()" style="background:#f5f3ff;border:2px solid #e9d5ff;border-radius:10px;padding:6px 12px;font-size:13px;font-weight:800;color:#7c3aed;white-space:nowrap;">← Back</button><div style="flex:1;"><div style="display:flex;justify-content:space-between;font-size:12px;font-weight:800;color:#7c3aed;margin-bottom:4px;"><span>${task.title}</span><span>${state.qIdx+1} / ${total}</span></div><div style="background:#e0e7ff;border-radius:12px;height:8px;overflow:hidden;"><div class="bar-fill" style="background:#7c3aed;height:100%;width:${pct}%;"></div></div></div></div>`;
-  if(state.currentCtx){
-    html+=`<div class="passage-box">📖 <b>Read this:</b><br><br>${state.currentCtx}</div>`;
+  let html=`<div style="padding-top:8px;"><div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;"><button onclick="renderSubjectScreen()" style="background:#f5f3ff;border:2px solid #e9d5ff;border-radius:10px;padding:6px 12px;font-size:13px;font-weight:800;color:#7c3aed;white-space:nowrap;">← Back</button><div style="flex:1;"><div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;color:#7c3aed;margin-bottom:4px;"><span>${task.title}</span><span style="white-space:nowrap;">${state.qIdx} / ${total} answered</span></div><div style="background:#e0e7ff;border-radius:12px;height:8px;overflow:hidden;"><div class="bar-fill" style="background:#7c3aed;height:100%;width:${pct}%;"></div></div></div></div>`;
+  if(skipped || entry.skipped){
+    const messages=[];
+    if(skipped) messages.push('Saved for later.');
+    if(entry.skipped) messages.push('Back to a skipped question.');
+    html+=`<p class="question-note" role="status">${messages.join(' ')}</p>`;
+  }
+  if(entry.passage){
+    html+=`<div class="passage-box">📖 <b>Read this:</b><br><br>${entry.passage}</div>`;
+  }
+  html+=`<div class="q-card"><div id="question-text" class="q-text" tabindex="-1">${q.q}</div>`;
+  if(q.spellingSentence && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){
+    html+=`<div class="spelling-audio">
+      <button class="question-action" onclick="hearSpelling('word')">🔊 Hear the word</button>
+      <button class="question-action" onclick="hearSpelling('slow')">Hear it slowly</button>
+      <button class="question-action" onclick="hearSpelling('sentence')">Use it in a sentence</button>
+      <details><summary>Voice settings</summary>
+        <label for="spelling-voice">English voice</label><br>
+        <select id="spelling-voice" onchange="saveSpellingVoice()"></select>
+        <button class="question-action" onclick="hearSpelling('preview')">Preview voice</button>
+      </details><p id="audio-feedback" role="status" class="question-feedback"></p>
+    </div>`;
   }
   if(q.t==='m'){
-    html+=`<div class="q-card"><div class="q-text">${q.q}</div>`;
     q.o.forEach((opt,i)=>{
       html+=`<button class="mcq-btn" data-opt="${i}">${opt}</button>`;
     });
-    html+=`</div>`;
   }else{
-    html+=`<div class="q-card"><div class="q-text">${q.q}</div><input type="text" id="answer-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" style="width:100%;padding:14px;font-size:16px;border:2px solid #e2e8f0;border-radius:12px;margin-bottom:12px;" placeholder="Type your answer"><button style="width:100%;padding:14px;font-size:16px;font-weight:700;background:#7c3aed;color:#fff;border-radius:12px;" onclick="checkInputAnswer()">Submit ✓</button></div>`;
+    html+=`<form id="answer-form"><input type="text" id="answer-input" aria-labelledby="question-text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" style="width:100%;padding:14px;font-size:16px;border:2px solid #e2e8f0;border-radius:12px;margin-bottom:12px;" placeholder="Type your answer"><button style="width:100%;padding:14px;font-size:16px;font-weight:700;background:#7c3aed;color:#fff;border-radius:12px;">Submit ✓</button></form>`;
+  }
+  html+=`<p id="answer-feedback" class="question-feedback" role="status"></p></div>`;
+  if(state.qIdx<total-1){
+    html+=`<button id="skip-question" class="question-action" onclick="skipQuestion()">↪ Skip for now</button>`;
   }
   html+=`</div>`;
   document.getElementById('screen-task').innerHTML=html;
   show('screen-task');
-  const inp=document.getElementById('answer-input');
-  if(inp) setTimeout(()=>inp.focus(),80);
+  updateSpellingVoices();
+  if(focusQuestion) document.getElementById('question-text').focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+
+function skipQuestion(){
+  if(state.answerLocked || state.qIdx>=state.queue.length-1) return;
+  const [entry]=state.queue.splice(state.qIdx,1);
+  entry.skipped=true;
+  state.queue.push(entry);
+  renderTask(true,true);
+}
+
+function updateSpellingVoices(){
+  const select=document.getElementById('spelling-voice');
+  if(!select) return;
+  const voices=speechSynthesis.getVoices().filter(voice=>/^en(?:-|$)/i.test(voice.lang));
+  const isBritish=voice=>voice.lang.toLowerCase()==='en-gb';
+  const isEnhanced=voice=>/enhanced|premium|natural|neural/i.test(voice.name);
+  const preferred=voices.find(voice=>isBritish(voice)&&isEnhanced(voice))
+    ||voices.find(isBritish);
+  select.replaceChildren(new Option('Automatic (British English)', ''));
+  voices.sort((a,b)=>Number(isBritish(b))-Number(isBritish(a))||a.name.localeCompare(b.name));
+  voices.forEach(voice=>select.add(new Option(voice.name+' ('+voice.lang+')',voice.voiceURI)));
+  let savedVoice='';
+  try{savedVoice=localStorage.getItem('spellingVoice')||'';}catch{}
+  select.value=voices.some(voice=>voice.voiceURI===savedVoice)?savedVoice:'';
+  return preferred;
+}
+
+function saveSpellingVoice(){
+  stopSpeaking();
+  try{localStorage.setItem('spellingVoice',document.getElementById('spelling-voice').value);}catch{}
+}
+
+function stopSpeaking(){
+  if(!spokenPrompt) return;
+  spokenPrompt=null;
+  speechSynthesis.cancel();
+}
+
+function hearSpelling(mode){
+  const select=document.getElementById('spelling-voice');
+  if(!select || state.answerLocked) return;
+  stopSpeaking();
+  const feedback=document.getElementById('audio-feedback');
+  feedback.textContent='';
+  const q=state.queue[state.qIdx].question;
+  const sample='Hello! Let’s practise spelling together.';
+  const content=mode==='preview'?sample:mode==='sentence'?q.spellingSentence:q.a;
+  const prompt=new SpeechSynthesisUtterance(content);
+  const selected=speechSynthesis.getVoices().find(voice=>voice.voiceURI===select.value);
+  const voice=selected||updateSpellingVoices();
+  if(voice) prompt.voice=voice;
+  prompt.lang=voice?.lang||'en-GB';
+  prompt.rate=mode==='slow'?0.72:0.9;
+  prompt.onend=()=>{if(spokenPrompt===prompt) spokenPrompt=null;};
+  prompt.onerror=()=>{
+    if(spokenPrompt!==prompt) return;
+    spokenPrompt=null;
+    feedback.textContent='The voice could not play. Try another voice or keep going with the choices.';
+  };
+  spokenPrompt=prompt;
+  speechSynthesis.speak(prompt);
 }
 
 document.addEventListener('DOMContentLoaded',function(){
-  document.getElementById('screen-task').addEventListener('click',function(e){
+  window.speechSynthesis?.addEventListener('voiceschanged',updateSpellingVoices);
+  const screen=document.getElementById('screen-task');
+  screen.addEventListener('submit',function(e){
+    if(e.target.id!=='answer-form') return;
+    e.preventDefault();
+    checkInputAnswer();
+  });
+  screen.addEventListener('click',function(e){
     const btn=e.target.closest('[data-opt]');
-    if(!btn) return;
-    const sub=CUR[state.child][state.subject];
-    const task=sub.tasks.find(t=>t.id===state.taskId);
-    const q=task.questions[state.qIdx];
+    if(!btn || state.answerLocked) return;
+    const q=state.queue[state.qIdx].question;
     const selected=q.o[parseInt(btn.dataset.opt)];
     if(selected===q.a){
       state.taskAnswers.push({q:q.q,correct:true});
@@ -290,7 +396,7 @@ document.addEventListener('DOMContentLoaded',function(){
       btn.style.borderColor='#ef4444';
       btn.style.background='#fef2f2';
       setTimeout(()=>{btn.style.borderColor='#e2e8f0';btn.style.background='#f8fafc';},800);
-      alert('Not quite – try again! 💪');
+      document.getElementById('answer-feedback').textContent='Not quite. Give it another try! 💪';
     }
   });
 });
@@ -299,10 +405,16 @@ function normalizeAnswer(str){
   return str.toString().toLowerCase().trim().replace(/\s+/g,' ').replace(/[,£$%]/g,'').replace(/\.0+$/,'');
 }
 function checkInputAnswer(){
-  const sub=CUR[state.child][state.subject];
-  const task=sub.tasks.find(t=>t.id===state.taskId);
-  const q=task.questions[state.qIdx];
-  const input=document.getElementById('answer-input').value.trim();
+  if(state.answerLocked) return;
+  const q=state.queue[state.qIdx].question;
+  const field=document.getElementById('answer-input');
+  const input=field.value.trim();
+  const feedback=document.getElementById('answer-feedback');
+  if(!input){
+    feedback.textContent='Type an answer first.';
+    field.focus();
+    return;
+  }
   const userAns=normalizeAnswer(input);
   const correctAns=normalizeAnswer(q.a);
   if(userAns===correctAns||(!isNaN(userAns)&&!isNaN(correctAns)&&parseFloat(userAns)===parseFloat(correctAns))){
@@ -310,23 +422,26 @@ function checkInputAnswer(){
     markCorrect();
   }else{
     state.taskAnswers.push({q:q.q,correct:false,userAns:input,correctAns:q.a});
-    alert('Not quite – try again! 💪');
+    feedback.textContent='Not quite. Give it another try! 💪';
   }
 }
 
 function markCorrect(){
+  state.answerLocked=true;
+  stopSpeaking();
+  document.querySelectorAll('#screen-task [data-opt], #answer-form button, #skip-question, .spelling-audio button').forEach(button=>button.disabled=true);
+  document.getElementById('answer-feedback').textContent='You got it! ⭐';
   state.xp+=10;
   document.getElementById('xp-display').textContent=`⭐ ${state.xp} XP`;
   showStarBurst();
-  setTimeout(nextQuestion,800);
+  advanceTimer=setTimeout(nextQuestion,800);
 }
 
 function nextQuestion(){
-  const sub=CUR[state.child][state.subject];
-  const task=sub.tasks.find(t=>t.id===state.taskId);
   state.qIdx++;
-  if(state.qIdx<task.questions.length){
-    renderTask();
+  state.answerLocked=false;
+  if(state.qIdx<state.queue.length){
+    renderTask(false,true);
   }else{
     showResult();
   }
@@ -367,7 +482,7 @@ function showResult(){
     });
     html+=`</div>`;
   }
-  html+=`<button style="width:100%;padding:14px;font-size:16px;font-weight:700;background:#7c3aed;color:#fff;border-radius:12px;margin-bottom:12px;" onclick="${passed?'renderSubjectScreen()':'renderTask()'}">`;
+  html+=`<button style="width:100%;padding:14px;font-size:16px;font-weight:700;background:#7c3aed;color:#fff;border-radius:12px;margin-bottom:12px;" onclick="${passed?'renderSubjectScreen()':`selectTask(${task.id})`}">`;
   html+=passed?'Next Task →':'Try Again';
   html+=`</button><button style="width:100%;padding:14px;font-size:16px;font-weight:700;background:#f5f3ff;color:#7c3aed;border:2px solid #e9d5ff;border-radius:12px;" onclick="selectChild('${state.child}')">Change Subject</button></div>`;
   document.getElementById('screen-result').innerHTML=html;

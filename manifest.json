@@ -2,7 +2,7 @@
   "name": "Study Time!",
   "short_name": "Study Time",
   "description": "Fun study app for Amelia and Adela",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#fdf4ff",
   "theme_color": "#7c3aed",
